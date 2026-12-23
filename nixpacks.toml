@@ -1,2 +1,2 @@
 [phases.setup]
-nixPkgs = ["ffmpeg", "imagemagick", "libwebp"]
+nixPkgs = ["...", "ffmpeg", "imagemagick", "libwebp"]
